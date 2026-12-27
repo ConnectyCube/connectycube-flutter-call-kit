@@ -1,3 +1,7 @@
+## Unreleased
+- (Android) Migrate the plugin to Flutter's built-in Kotlin support;
+- Raise minimum supported Flutter/Dart versions to `3.44.0`/`3.12.0` for the Kotlin compiler options DSL;
+
 ## 2.9.0
 - (iOS) Add Swift Package Manager support alongside the existing CocoaPods support;
 - (iOS) Raise minimum supported Flutter/Dart versions to `3.41.0`/`3.11.0`, required by Flutter's Swift Package Manager integration;
