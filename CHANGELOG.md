@@ -1,5 +1,7 @@
 ## Unreleased
 - (Android) Migrate the plugin to Flutter's built-in Kotlin support;
+- (Android) Update the example app to AGP `9.3.1` and Gradle `9.5.0`, enable built-in Kotlin, and set `android.newDsl=false`;
+- (Android) Remove the obsolete `android.enableR8` setting from the example app's Gradle properties;
 - Raise minimum supported Flutter/Dart versions to `3.44.0`/`3.12.0` for the Kotlin compiler options DSL;
 
 ## 2.9.0
